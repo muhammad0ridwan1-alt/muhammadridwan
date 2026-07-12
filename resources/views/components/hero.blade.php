@@ -15,7 +15,7 @@
             <a href="#projects" class="px-8 py-3 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/50 hover:bg-cyan-500/20 glow-cyan transition-all duration-300 backdrop-blur-sm animate-floating">
                 [ View My Projects ]
             </a>
-            <a href="#" class="px-8 py-3 rounded-full bg-purple-500/10 text-purple-400 border border-purple-500/50 hover:bg-purple-500/20 glow-purple transition-all duration-300 backdrop-blur-sm animate-floating" style="animation-delay: 0.5s;">
+            <a href="{{ asset('cv.pdf') }}" target="_blank" class="px-8 py-3 rounded-full bg-purple-500/10 text-purple-400 border border-purple-500/50 hover:bg-purple-500/20 glow-purple transition-all duration-300 backdrop-blur-sm animate-floating" style="animation-delay: 0.5s;">
                 [ Download CV ]
             </a>
         </div>
