@@ -23,19 +23,14 @@
 
     <!-- Futuristic Visual / Antigravity Element -->
     <div class="flex-1 flex justify-center items-center relative h-64 md:h-auto z-10 w-full animate-floating" style="animation-delay: 1s;">
-        <!-- Core floating orb -->
-        <div class="w-48 h-48 md:w-64 md:h-64 rounded-full bg-gradient-to-tr from-cyan-500 to-purple-600 p-[2px] opacity-80 glow-cyan-hover transition-shadow duration-500">
-            <div class="w-full h-full rounded-full bg-slate-900 flex items-center justify-center backdrop-blur-xl">
-                <!-- Abstract Data / Code visual -->
-                <div class="space-y-3 opacity-60">
-                    <div class="h-2 w-24 bg-cyan-400/50 rounded-full animate-pulse"></div>
-                    <div class="h-2 w-32 bg-purple-400/50 rounded-full animate-pulse" style="animation-delay: 0.2s;"></div>
-                    <div class="h-2 w-16 bg-cyan-400/50 rounded-full animate-pulse" style="animation-delay: 0.4s;"></div>
-                </div>
+        <!-- Profile Image with Antigravity Glow -->
+        <div class="w-56 h-56 md:w-80 md:h-80 rounded-full bg-gradient-to-tr from-cyan-500 to-purple-600 p-[3px] glow-cyan-hover transition-shadow duration-500 relative z-20">
+            <div class="w-full h-full rounded-full overflow-hidden bg-slate-900">
+                <img src="{{ asset('images/profile.jpg') }}" alt="Muhammad Ridwan" class="w-full h-full object-cover object-center opacity-90 hover:opacity-100 transition-opacity duration-300">
             </div>
         </div>
         <!-- Orbiting elements to enhance antigravity feel -->
-        <div class="absolute w-64 h-64 md:w-80 md:h-80 border border-slate-700 rounded-full animate-[spin_10s_linear_infinite] opacity-50"></div>
-        <div class="absolute w-72 h-72 md:w-96 md:h-96 border border-slate-800 rounded-full animate-[spin_15s_linear_infinite_reverse] opacity-50"></div>
+        <div class="absolute w-72 h-72 md:w-[26rem] md:h-[26rem] border border-cyan-500/30 rounded-full animate-[spin_10s_linear_infinite] opacity-50 z-10"></div>
+        <div class="absolute w-80 h-80 md:w-[30rem] md:h-[30rem] border border-purple-500/30 rounded-full animate-[spin_15s_linear_infinite_reverse] opacity-50 z-10"></div>
     </div>
 </section>
